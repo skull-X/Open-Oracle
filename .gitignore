@@ -1,0 +1,7 @@
+node_modules/
+service/dist/
+contracts/oracle/target/
+.env
+.env.*
+!.env.example
+.DS_Store
